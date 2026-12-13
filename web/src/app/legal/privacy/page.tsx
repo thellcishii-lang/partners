@@ -166,7 +166,7 @@ export default function PrivacyPage() {
       <section className="mb-6">
         <h2 className="mb-3 text-lg font-bold">第10条（プライバシーポリシーの変更）</h2>
         <ol className="list-decimal space-y-2 pl-6 text-sm leading-relaxed">
-          <li>本ポリシーの内容は、法令その他本ポリシーに別段の定めのある事項を除いて、利用者に通知することなく、変更することができるものとします。</li>
+          <li>本ポリシーの内容を変更する場合は、事前に利用者へ通知または本ウェブサイト上で公表します。</li>
           <li>当社が別途定める場合を除いて、変更後のプライバシーポリシーは、本ウェブサイトに掲載したときから効力を生じるものとします。</li>
         </ol>
       </section>
